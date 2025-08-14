@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+    <meta charset="utf-8">
+    <title>Register Form Start</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+
+    <form class="signup-form" action="/register" method="post">
+    </form>
+    <form class="signup-form" action="/register" method="post">
+
+        <!-- form header -->
+        <div class="form-header">
+        </div>
+    
+        <!-- form body -->
+        <div class="form-body">
+        </div>
+        
+        <!-- form footer -->
+        <div class="form-footer">
+        </div>
+        <!-- form header -->
+<div class="form-header">
+    <h1>Create Account</h1>
+  </div>
+  <!-- form body -->
+<div class="form-body">
+
+    <!-- Firstname and Lastname -->
+    <div class="horizontal-group">
+        <div class="form-group left">
+            <label for="firstname" class="label-title">First name *</label>
+            <input type="text" id="firstname" class="form-input" placeholder="enter your first name" required="required" />
+        </div>
+        <div class="form-group right">
+            <label for="lastname" class="label-title">Last name</label>
+            <input type="text" id="lastname" class="form-input" placeholder="enter your last name" />
+        </div>
+    </div>
+    <!-- Email -->
+<div class="form-group">
+    <label for="email" class="label-title">Email*</label>
+    <input type="email" id="email" class="form-input" placeholder="enter your email" required="required">
+  </div>
+  
+  <!-- Password and confirm password -->
+  <div class="horizontal-group">
+  
+    <div class="form-group left">
+      <label for="password" class="label-title">Password *</label>
+      <input type="password" id="password" class="form-input" placeholder="enter your password" required="required">
+    </div>
+  
+    <div class="form-group right">
+      <label for="confirm-password" class="label-title">Confirm Password *</label>
+      <input type="password" class="form-input" id="password" placeholder="enter your password again" required="required">  
+    </div>
+    
+    <!-- Gender and Hobbies -->
+<div class="horizontal-group">
+
+    <div class="form-group left">
+        <label class="label-title">Gender:</label>
+        <div class="input-group">
+            <label for="male">
+                <input type="radio" name="gender" value="male" id="male"> Male</label>
+            <label for="female">
+                <input type="radio" name="gender" value="female" id="female"> Female</label>
+        </div>
+    </div>
+
+    <div class="form-group right">
+        <label class="label-title">Hobbies</label>
+        <div>
+            <label>
+                <input type="checkbox" value="Web">Music</label>
+            <label>
+                <input type="checkbox" value="iOS">Sports</label>
+            <label>
+                <input type="checkbox" value="Andriod">Travel</label>
+            <label>
+                <input type="checkbox" value="Game">Movies</label>
+        </div>
+    </div>
+     <!-- Source of Income and Income Amount -->
+<div class="horizontal-group">
+
+    <div class="form-group left" >
+      <label class="label-title">Ocupation</label>
+      <select class="form-input" id="level" >
+        <option value="B">Farmer</option>
+        <option value="I">Teacher</option>
+        <option value="A">Business Man</option>
+        <option value="B">Artist</option>
+        <option value="I">Tailor</option>
+        <option value="A">Business Woman</option>
+        <option value="B">Programmer</option>
+        <option value="I">Computer Engineer</option>
+        <option value="A">Banker</option>
+        <option value="B">Driver</option>
+        <option value="I">Mechanic</option>
+        <option value="A">Police Officer</option>
+        <option value="B">Soilder</option>
+        <option value="I">Trader</option>
+        <option value="A">Welder</option>
+        <option value="B">Painter</option>
+        <option value="I">Architect</option>
+        <option value="A">Civil Engineering</option>
+      </select>
+    </div>
+    
+    <div class="form-group right">
+      <label for="experience" class="label-title">Income</label>
+      <input type="range" min="5" max="100" step="5"  value="0" id="experience" class="form-input" onChange="change();" style="height:28px;width:78%;padding:0;">
+      <span id="range-label">20K</span>
+    </div>
+    <!-- Script for range input label -->
+    <script>
+        var rangeLabel = document.getElementById("range-label");
+        var experience = document.getElementById("experience");
+        function change() {
+        rangeLabel.innerText = experience.value + "K";
+        }
+      </script>
+  </div>
+   <!-- Profile picture and Age -->
+<div class="horizontal-group">
+
+    <div class="form-group left" >
+      <label for="choose-file" class="label-title">Upload Profile Picture</label>
+      <input type="file" id="choose-file" size="80">
+    </div>
+    
+    <div class="form-group right">
+      <label for="experience" class="label-title">Age</label>
+      <input type="number" min="18" max="60"  value="18" class="form-input">
+    </div>
+  <!-- Bio -->
+<div class="form-group">
+    <label for="choose-file" class="label-title">Bio</label>
+    <text area class="form-input" rows="4" cols="50" style="height:auto"></textarea>
+  </div>
+  <!-- form footer -->
+<div class="form-footer">
+    <button type="submit" class="btn">Create</button> 
+    <a href="http://127.0.0.1:5501/index.html"></a>
+</div>
+
+  </body>
+</html>
